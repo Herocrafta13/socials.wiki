@@ -1,1 +1,2 @@
-![](https://www.logo.wine/a/logo/YouTube/YouTube-Icon-Full-Color-Logo.wine.svg)Welcome to the socials wiki!
+![](https://i.ibb.co/jJsHf4B/Untitled31-20211017151343.png)
+hi
